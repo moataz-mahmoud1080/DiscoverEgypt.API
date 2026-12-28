@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Historical Places | Discover Egypt</title>
+
+    <link rel="preload" as="image" href="images/BackGround.jpg">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/places.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h2>Discover Egypt</h2>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="places.html">Places</a></li>
+                <li><a href="index.html#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Page Header -->
+        <section class="page-header">
+
+            <h1>Explore Historical Places</h1>
+
+            <p>
+                Discover the amazing historical landmarks
+                and ancient monuments of Egypt.
+            </p>
+
+        </section>
+
+        <!-- Search and Filter -->
+        <section class="search-section">
+
+            <input type="text" id="searchInput" placeholder="Search for a place...">
+
+            <select id="categoryFilter">
+
+                <option value="all">All Categories</option>
+                <option value="Pyramids">Pyramids</option>
+                <option value="Temples">Temples</option>
+                <option value="Monuments">Monuments</option>
+
+            </select>
+
+        </section>
+
+        <!-- Places Cards -->
+        <section class="all-places">
+
+            <div class="places-container" id="placesContainer">
+                <!-- JavaScript will generate place cards here -->
+
+            </div>
+
+            <p id="noResults" class="no-results">
+                No places found.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>Discover Egypt</h3>
+
+        <p>Explore the beauty of ancient Egypt.</p>
+
+        <p>© 2026 Discover Egypt. All Rights Reserved.</p>
+        <p>By Moataz Mahmoud</p>
+
+
+    </footer>
+
+    <script type="module" src="js/places.js"></script>
+
+</body>
+
+</html>

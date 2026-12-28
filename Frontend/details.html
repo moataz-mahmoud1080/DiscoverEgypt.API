@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place Details | Discover Egypt</title>
+    <link rel="preload" as="image" href="images/BackGround.jpg">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/details.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h2>Discover Egypt</h2>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="places.html">Places</a></li>
+                <li><a href="index.html#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- Place Details -->
+    <section class="place-details">
+
+        <!-- Not Found Message -->
+        <p id="notFoundMessage" class="no-results">
+            Sorry, this place was not found.
+            <br>
+            <a href="places.html">Back to Places</a>
+        </p>
+
+        <div class="details-container" hidden>
+            <img src="" alt="Place Image" id="placeImage">
+
+            <div class="details-content">
+
+                <span id="placeCategory" class="details-category"></span>
+
+                <h1 id="placeName"></h1>
+
+                <p id="placeDescription"></p>
+
+                <div class="place-info">
+
+                    <div class="info-item">
+                        <h3>Location</h3>
+                        <p id="placeLocation"></p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>Historical Period</h3>
+                        <p id="placePeriod"></p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>Built By</h3>
+                        <p id="placeBuilder"></p>
+                    </div>
+
+                </div>
+
+                <div class="historical-significance">
+
+                    <h2>Historical Significance</h2>
+
+                    <p id="placeSignificance"></p>
+
+                </div>
+
+                <a href="places.html" class="explore-btn">Back to Places</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <h3>Discover Egypt</h3>
+        <p>Explore the beauty of ancient Egypt.</p>
+        <p>© 2026 Discover Egypt. All Rights Reserved.</p>
+        <p>By Moataz Mahmoud</p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script type="module" src="js/details.js"></script>
+</body>
+
+</html>

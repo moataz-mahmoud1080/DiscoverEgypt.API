@@ -1,0 +1,136 @@
+/* =================================
+   Responsive Design
+================================= */
+
+@media (max-width: 768px) {
+
+    /* Navbar */
+
+    header,
+    body > nav {
+        padding: 16px 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 20px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        min-height: unset;
+        padding: 55px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .hero-slider {
+        height: 230px;
+    }
+
+
+    /* About */
+
+    .about {
+        padding: 55px 20px;
+    }
+
+    .about h2 {
+        font-size: 27px;
+    }
+
+
+    /* Featured Places */
+
+    .featured-places {
+        padding: 50px 20px;
+    }
+
+    .featured-places h2 {
+        font-size: 27px;
+    }
+
+    .places-container {
+        flex-direction: column;
+    }
+
+    .place-card {
+        width: 100%;
+    }
+
+
+    /* Places Page */
+
+    .page-header {
+        padding: 45px 20px;
+    }
+
+    .page-header h1 {
+        font-size: 29px;
+    }
+
+    .page-header p {
+        font-size: 15px;
+    }
+
+    .search-section {
+        flex-direction: column;
+    }
+
+    .search-section input,
+    .search-section select {
+        width: 100%;
+    }
+
+    .all-places {
+        padding: 20px 20px 45px;
+    }
+
+    .all-places .places-container {
+        flex-direction: column;
+    }
+
+
+    /* Details */
+
+    .place-details {
+        padding: 40px 5%;
+    }
+
+    .details-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .details-container img {
+        width: 100%;
+        height: 280px;
+    }
+
+    .details-content {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .details-content h1 {
+        font-size: 28px;
+    }
+
+    .place-info {
+        grid-template-columns: 1fr;
+    }
+
+}

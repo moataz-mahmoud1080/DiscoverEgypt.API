@@ -1,0 +1,132 @@
+/* =================================
+   Place Details Page
+================================= */
+
+.place-details {
+    padding: 70px 8%;
+    min-height: 70vh;
+    background: transparent;
+}
+
+.details-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 45px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.details-container img {
+    width: 48%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 12px;
+
+    border: 1px solid rgba(198, 161, 91, 0.4);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.details-content {
+    flex: 1;
+
+    background: rgba(20, 20, 20, 0.85);
+    backdrop-filter: blur(8px);
+
+    padding: 25px;
+    border: 1px solid rgba(198, 161, 91, 0.25);
+    border-radius: 12px;
+}
+
+.details-category {
+    display: inline-block;
+    color: #d4af70;
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.details-content h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+    color: #e5c58b;
+}
+
+.details-content > p {
+    line-height: 1.9;
+    margin-bottom: 25px;
+    color: #e0ddd6;
+}
+
+
+/* Place Information */
+
+.place-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.info-item {
+    background: rgba(198, 161, 91, 0.1);
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid rgba(198, 161, 91, 0.25);
+}
+
+.info-item h3 {
+    color: #d4af70;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.info-item p {
+    color: #e8e5df;
+    line-height: 1.6;
+}
+
+
+/* Historical Significance */
+
+.historical-significance {
+    margin: 30px 0;
+}
+
+.historical-significance h2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+    color: #e5c58b;
+}
+
+.historical-significance p {
+    line-height: 1.9;
+    color: #e0ddd6;
+}
+
+
+/* Not Found */
+
+#notFoundMessage {
+    text-align: center;
+    color: white;
+    font-size: 18px;
+    line-height: 1.8;
+
+    background: rgba(17, 17, 17, 0.85);
+    padding: 35px;
+    border-radius: 10px;
+}
+
+#notFoundMessage a {
+    color: #d4af70;
+    text-decoration: none;
+}
+
+#notFoundMessage a:hover {
+    text-decoration: underline;
+}
+/* Hide details when place is not found */
+.details-container[hidden] {
+    display: none !important;
+}

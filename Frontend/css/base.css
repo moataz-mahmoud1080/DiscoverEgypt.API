@@ -1,0 +1,55 @@
+/* =================================
+   1. General Styles
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: #171717;
+}
+
+body {
+    font-family: Arial, sans-serif;
+
+    background-color: #171717;
+    background-image: url("../images/BackGround.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    color: #f5f0e6;
+}
+
+
+/* =================================
+   2. Buttons
+================================= */
+
+.btn,
+.explore-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #d4af70, #b89552);
+    color: #171717;
+    padding: 14px 30px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover,
+.explore-btn:hover {
+    background: linear-gradient(135deg, #e5c58b, #c6a15b);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(198, 161, 91, 0.3);
+}

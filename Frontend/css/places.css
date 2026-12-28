@@ -1,0 +1,103 @@
+/* =================================
+   Places Page
+================================= */
+
+/* Page Header */
+
+.page-header {
+    background: rgba(17, 17, 17, 0.78);
+    backdrop-filter: blur(8px);
+
+    text-align: center;
+    padding: 70px 20px;
+
+    border-bottom: 1px solid rgba(198, 161, 91, 0.2);
+}
+
+.page-header h1 {
+    font-size: 38px;
+    color: #e5c58b;
+    margin-bottom: 15px;
+}
+
+.page-header p {
+    font-size: 17px;
+    color: #e0ddd6;
+    line-height: 1.8;
+}
+
+
+/* Search and Filter */
+
+.search-section {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 40px 20px;
+    background: rgba(17, 17, 17, 0.55);
+}
+
+.search-section input,
+.search-section select {
+    padding: 13px 15px;
+    font-size: 16px;
+
+    background: rgba(20, 20, 20, 0.9);
+    color: white;
+
+    border: 1px solid rgba(198, 161, 91, 0.5);
+    border-radius: 6px;
+
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.search-section input {
+    width: 350px;
+}
+
+.search-section input::placeholder {
+    color: #c5c0b7;
+}
+
+.search-section input:focus,
+.search-section select:focus {
+    border-color: #e5c58b;
+}
+
+.search-section select {
+    cursor: pointer;
+}
+
+
+/* All Places */
+
+.all-places {
+    padding: 20px 8% 70px;
+    background: transparent;
+}
+
+.all-places .places-container {
+    flex-wrap: wrap;
+}
+
+.all-places .place-card {
+    min-width: 250px;
+}
+
+.all-places .place-card .btn {
+    margin: 15px;
+    font-size: 14px;
+    padding: 11px 20px;
+}
+
+
+/* No Results */
+
+.no-results {
+    display: none;
+    text-align: center;
+    color: #e5c58b;
+    font-size: 18px;
+    padding: 30px;
+}
