@@ -1,0 +1,167 @@
+﻿[
+    {
+        "id": 1,
+        "name": "Pyramids of Giza",
+        "category": "Pyramids",
+        "image": "images/pyramids.jpg",
+        "description": "The Pyramids of Giza are among the most famous ancient monuments in the world. They were built during the Old Kingdom as royal tombs for the Egyptian pharaohs.",
+        "location": "Giza, Egypt",
+        "period": "Old Kingdom - Fourth Dynasty",
+        "builder": "Pharaohs Khufu, Khafre, and Menkaure",
+        "significance": "The pyramids demonstrate the remarkable engineering, architectural, and organizational skills of ancient Egyptians. The Great Pyramid of Khufu is the only surviving Wonder of the Ancient World."
+    },
+    {
+        "id": 2,
+        "name": "Great Sphinx",
+        "category": "Monuments",
+        "image": "images/sphinx.jpg",
+        "description": "The Great Sphinx is a massive limestone statue with the body of a lion and the head of a human. It stands on the Giza Plateau near the pyramids.",
+        "location": "Giza Plateau, Giza, Egypt",
+        "period": "Old Kingdom - Fourth Dynasty",
+        "builder": "Commonly attributed to Pharaoh Khafre",
+        "significance": "The Great Sphinx is one of the most recognizable symbols of ancient Egypt. It represents the combination of human intelligence and the strength of a lion."
+    },
+    {
+        "id": 3,
+        "name": "Abu Simbel",
+        "category": "Temples",
+        "image": "images/abu-simbel.jpg",
+        "description": "Abu Simbel is an ancient temple complex famous for its enormous rock-cut statues. It was built during the reign of Pharaoh Ramses II.",
+        "location": "Aswan Governorate, Southern Egypt",
+        "period": "New Kingdom - Nineteenth Dynasty",
+        "builder": "Pharaoh Ramses II",
+        "significance": "The temples demonstrate the power and achievements of Ramses II. They were also relocated in an international preservation project to protect them from the rising waters of Lake Nasser."
+    },
+    {
+        "id": 4,
+        "name": "Karnak Temple",
+        "category": "Temples",
+        "image": "images/karnak.jpg",
+        "description": "Karnak Temple is one of the largest religious complexes ever built. It contains impressive columns, statues, obelisks, and sacred buildings constructed by several pharaohs.",
+        "location": "Luxor, Egypt",
+        "period": "Middle Kingdom to Ptolemaic Period",
+        "builder": "Several Egyptian pharaohs",
+        "significance": "Karnak was one of the most important religious centers in ancient Egypt and was mainly dedicated to the god Amun-Ra."
+    },
+    {
+        "id": 5,
+        "name": "Luxor Temple",
+        "category": "Temples",
+        "image": "images/luxor-temple.jpg",
+        "description": "Luxor Temple is an ancient Egyptian temple located on the east bank of the Nile River. It was built mainly during the New Kingdom and was connected to Karnak Temple by an avenue of sphinxes.",
+        "location": "Luxor, Egypt",
+        "period": "New Kingdom",
+        "builder": "Amenhotep III and Ramses II",
+        "significance": "The temple played an important role in the annual Opet Festival, which celebrated the renewal of the pharaoh's divine power."
+    },
+    {
+        "id": 6,
+        "name": "Valley of the Kings",
+        "category": "Monuments",
+        "image": "images/valley-of-the-kings.jpg",
+        "description": "The Valley of the Kings is a famous archaeological site containing rock-cut tombs of many ancient Egyptian kings and powerful nobles. Its tombs are decorated with colorful paintings and religious texts.",
+        "location": "West Bank, Luxor, Egypt",
+        "period": "New Kingdom",
+        "builder": "Royal tombs commissioned by New Kingdom pharaohs",
+        "significance": "The valley provides important information about ancient Egyptian burial traditions, beliefs about the afterlife, and royal history."
+    },
+    {
+        "id": 7,
+        "name": "Temple of Hatshepsut",
+        "category": "Temples",
+        "image": "images/hatshepsut-temple.jpg",
+        "description": "The Temple of Hatshepsut is a magnificent funerary temple built into the cliffs of Deir el-Bahari. It is famous for its terraces, long ramps, and elegant architecture.",
+        "location": "Deir el-Bahari, Luxor, Egypt",
+        "period": "New Kingdom - Eighteenth Dynasty",
+        "builder": "Queen Hatshepsut",
+        "significance": "The temple celebrates the reign of one of ancient Egypt's most successful female pharaohs and reflects the architectural achievements of her time."
+    },
+    {
+        "id": 8,
+        "name": "Philae Temple",
+        "category": "Temples",
+        "image": "images/philae.jpg",
+        "description": "Philae Temple is an ancient temple complex dedicated mainly to the goddess Isis. It is famous for its beautiful columns, detailed carvings, and island setting.",
+        "location": "Agilkia Island, Aswan, Egypt",
+        "period": "Ptolemaic and Roman Periods",
+        "builder": "Ptolemaic rulers and Roman emperors",
+        "significance": "The temple was carefully relocated to protect it from flooding after the construction of the Aswan High Dam, becoming an important example of international heritage preservation."
+    },
+    {
+        "id": 9,
+        "name": "Edfu Temple",
+        "category": "Temples",
+        "image": "images/edfu.jpg",
+        "description": "Edfu Temple is one of the best-preserved ancient Egyptian temples. It was dedicated to Horus, the falcon-headed god, and features large gateways and detailed wall inscriptions.",
+        "location": "Edfu, Aswan Governorate, Egypt",
+        "period": "Ptolemaic Period",
+        "builder": "Ptolemaic rulers",
+        "significance": "Its excellent state of preservation provides valuable information about ancient Egyptian religious rituals, mythology, and temple architecture."
+    },
+    {
+        "id": 10,
+        "name": "Kom Ombo Temple",
+        "category": "Temples",
+        "image": "images/kom-ombo.jpg",
+        "description": "Kom Ombo Temple is a unique ancient Egyptian temple with a symmetrical design. It was dedicated to two gods: Sobek, the crocodile god, and Horus the Elder.",
+        "location": "Kom Ombo, Aswan Governorate, Egypt",
+        "period": "Ptolemaic Period",
+        "builder": "Ptolemaic rulers",
+        "significance": "The temple is unique because it contains two parallel sections dedicated to different gods, reflecting the religious traditions of ancient Egypt."
+    },
+    {
+        "id": 11,
+        "name": "Step Pyramid of Djoser",
+        "category": "Pyramids",
+        "image": "images/step-pyramid.jpg",
+        "description": "The Step Pyramid of Djoser is one of the earliest large-scale stone monuments in ancient Egypt. It consists of six levels built on top of each other.",
+        "location": "Saqqara, Giza Governorate, Egypt",
+        "period": "Old Kingdom - Third Dynasty",
+        "builder": "King Djoser, designed by Imhotep",
+        "significance": "It represents a major development in ancient Egyptian architecture and is considered an important step in the evolution of pyramid construction."
+    },
+    {
+        "id": 12,
+        "name": "Bent Pyramid",
+        "category": "Pyramids",
+        "image": "images/bent-pyramid.jpg",
+        "description": "The Bent Pyramid is an unusual ancient Egyptian pyramid with a noticeable change in the angle of its sides. Its distinctive shape makes it one of the most recognizable pyramids in Egypt.",
+        "location": "Dahshur, Giza Governorate, Egypt",
+        "period": "Old Kingdom - Fourth Dynasty",
+        "builder": "Pharaoh Sneferu",
+        "significance": "The pyramid demonstrates the architectural experiments that helped ancient Egyptians develop the techniques used to build smooth-sided pyramids."
+    },
+    {
+        "id": 13,
+        "name": "Red Pyramid",
+        "category": "Pyramids",
+        "image": "images/red-pyramid.jpg",
+        "description": "The Red Pyramid is one of the largest pyramids in Egypt. It gets its name from the reddish color of its limestone blocks and is known for its smooth-sided design.",
+        "location": "Dahshur, Giza Governorate, Egypt",
+        "period": "Old Kingdom - Fourth Dynasty",
+        "builder": "Pharaoh Sneferu",
+        "significance": "It is considered one of the earliest successful true smooth-sided pyramids and represents an important achievement in pyramid construction."
+    },
+    {
+        "id": 14,
+        "name": "Citadel of Qaitbay",
+        "category": "Monuments",
+        "image": "images/qaitbay-citadel.jpg",
+        "description": "The Citadel of Qaitbay is a historic fortress built on the Mediterranean coast. It was constructed using stones from the site of the ancient Lighthouse of Alexandria.",
+        "location": "Alexandria, Egypt",
+        "period": "Mamluk Period - Fifteenth Century",
+        "builder": "Sultan Al-Ashraf Qaitbay",
+        "significance": "The citadel is an important example of medieval military architecture and was built to protect Alexandria's coastline."
+    },
+    {
+        "id": 15,
+        "name": "Egyptian Museum",
+        "category": "Monuments",
+        "image": "images/egyptian-museum.jpg",
+        "description": "The Egyptian Museum in Cairo is one of the world's most important museums dedicated to ancient Egyptian civilization. It houses a large collection of statues, jewelry, coffins, and archaeological artifacts.",
+        "location": "Tahrir Square, Cairo, Egypt",
+        "period": "Opened in 1902",
+        "builder": "Designed by Marcel Dourgnon",
+        "significance": "The museum preserves thousands of artifacts that help visitors understand the history, culture, art, and daily life of ancient Egypt."
+    }
+]
